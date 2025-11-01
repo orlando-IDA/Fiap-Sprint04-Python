@@ -1,5 +1,5 @@
 <div align="center">
-<img src="https://www.google.com/search?q=https://placehold.co/150x150/007BFF/FFFFFF%3Ftext%3DHC" alt="Logo HC" style="border-radius: 50%;">
+<img src="https://play-lh.googleusercontent.com/4Oji2vG102OWkYFUPE9yw0KGjX4BRwv-K0R4CR18sjrUqlSp-li8NwR-Z0RzAiNBCA" alt="Logo HC" style="border-radius: 50%;">
 <h1 style="color: #0056b3;">HC Simplifica Saúde</h1>
 <p>
 <strong>Projeto de Sistema Hospitalar para FIAP</strong>
